@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "857682971747",
+    "project_id": "dish-app-e0fe5",
+    "storage_bucket": "dish-app-e0fe5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:857682971747:android:17f64e957da54bd04bbc56",
+        "android_client_info": {
+          "package_name": "com.example.zartek"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "857682971747-vsmjkntjlktjmjcrs8l4u8tbp9es3rnf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.zartek",
+            "certificate_hash": "0a02fb937d7486f0c5c6a2bc53169debdbf58a57"
+          }
+        },
+        {
+          "client_id": "857682971747-603oeolomgq357dg505ok4l1gsf4k5e9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA575F7XDTCFCr8VCy257C5JtiVYqd_Iw0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "857682971747-603oeolomgq357dg505ok4l1gsf4k5e9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
